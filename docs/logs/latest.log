@@ -1866,3 +1866,29 @@
 2026-11-29 06:30:16 HKT [INFO] scraper_runner command=auto date=2026-11-29 tz=Asia/Hong_Kong
 2026-11-29 06:30:17 HKT [INFO] Detected HK race day 2026-11-29 ST (11 races)
 2026-11-29 06:30:17 HKT [INFO] 偵測到 ST 賽馬日，第一場 2026-11-29 12:45，監控窗 2026-11-29 12:25 開始；距離仍有 355 分鐘，稍後排程再啟動
+2026-11-29 16:09:18 HKT [INFO] scraper_runner command=auto date=2026-11-29 tz=Asia/Hong_Kong
+2026-11-29 16:09:19 HKT [INFO] Detected HK race day 2026-11-29 ST (11 races)
+2026-11-29 16:09:19 HKT [INFO] Race day 2026-11-29 ST first post 2026-11-29 12:45 — start monitor
+2026-11-29 16:09:19 HKT [INFO] Detected HK race day 2026-11-29 ST (11 races)
+2026-11-29 16:09:19 HKT [INFO] High-frequency monitor start 2026-11-29 ST interval=10s until 2026-11-29 18:45:00
+2026-11-29 16:09:20 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-11-29 16:09:20 HKT [INFO] Wrote 13 checkpoint rows from 13 ticks (races=[7])
+2026-11-29 16:09:32 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-11-29 16:09:43 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-11-29 16:09:54 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-11-29 16:10:06 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-11-29 16:10:07 HKT [INFO] Wrote 13 checkpoint rows from 13 ticks (races=[7])
+2026-11-29 16:10:18 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-11-29 16:10:18 HKT [INFO] Wrote 13 checkpoint rows from 13 ticks (races=[7])
+2026-11-29 16:10:28 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-11-29 16:10:29 HKT [INFO] Wrote 13 checkpoint rows from 13 ticks (races=[7])
+2026-11-29 16:10:39 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-11-29 16:10:40 HKT [INFO] Wrote 13 checkpoint rows from 13 ticks (races=[7])
+2026-11-29 16:10:50 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-11-29 16:10:50 HKT [INFO] Wrote 13 checkpoint rows from 13 ticks (races=[7])
+2026-11-29 16:11:01 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-11-29 16:11:02 HKT [INFO] Wrote 13 checkpoint rows from 13 ticks (races=[7])
+2026-11-29 16:11:13 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-11-29 16:11:13 HKT [INFO] Wrote 13 checkpoint rows from 13 ticks (races=[7])
+2026-11-29 16:11:24 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-11-29 16:11:24 HKT [INFO] Wrote 13 checkpoint rows from 13 ticks (races=[7])
