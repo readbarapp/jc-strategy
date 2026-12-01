@@ -2400,3 +2400,6 @@
 2026-12-01 14:58:44 HKT [INFO] scraper_runner command=auto date=2026-12-01 tz=Asia/Hong_Kong
 2026-12-01 14:58:48 HKT [INFO] No Hong Kong race meeting on 2026-12-01
 2026-12-01 14:58:48 HKT [INFO] 今日香港無賽馬日
+2026-12-02 00:52:26 HKT [INFO] scraper_runner command=auto date=2026-12-02 tz=Asia/Hong_Kong
+2026-12-02 00:52:26 HKT [INFO] Detected HK race day 2026-12-02 ST (9 races)
+2026-12-02 00:52:26 HKT [INFO] 偵測到 HV 賽馬日，第一場 2026-12-02 18:40，監控窗 2026-12-02 18:20 開始；距離仍有 1048 分鐘，稍後排程再啟動
