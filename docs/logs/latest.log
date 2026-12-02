@@ -2663,3 +2663,6 @@
 2026-12-02 22:57:43 HKT [INFO] Results R8: 12 runners
 2026-12-02 22:57:44 HKT [ERROR] results R9: AttributeError: 'str' object has no attribute 'get'
 2026-12-02 22:57:44 HKT [INFO] Backfilled 12 T-0 rows from official SP
+2026-12-03 06:15:41 HKT [INFO] scraper_runner command=auto date=2026-12-03 tz=Asia/Hong_Kong
+2026-12-03 06:15:44 HKT [INFO] No Hong Kong race meeting on 2026-12-03
+2026-12-03 06:15:44 HKT [INFO] 今日香港無賽馬日
