@@ -2531,3 +2531,6 @@
 2026-12-02 22:26:01 HKT [INFO] Pushed data commit to main
 2026-12-02 22:28:04 HKT [INFO] Pushed data commit to main
 2026-12-02 22:30:07 HKT [INFO] Pushed data commit to main
+2026-12-02 22:32:10 HKT [INFO] Pushed data commit to main
+2026-12-02 22:34:21 HKT [WARN] HKJC network ReadTimeout — backoff 8s
+2026-12-02 22:34:29 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
