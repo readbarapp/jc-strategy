@@ -2403,3 +2403,12 @@
 2026-12-02 00:52:26 HKT [INFO] scraper_runner command=auto date=2026-12-02 tz=Asia/Hong_Kong
 2026-12-02 00:52:26 HKT [INFO] Detected HK race day 2026-12-02 ST (9 races)
 2026-12-02 00:52:26 HKT [INFO] 偵測到 HV 賽馬日，第一場 2026-12-02 18:40，監控窗 2026-12-02 18:20 開始；距離仍有 1048 分鐘，稍後排程再啟動
+2026-12-02 21:57:29 HKT [INFO] scraper_runner command=auto date=2026-12-02 tz=Asia/Hong_Kong
+2026-12-02 21:57:30 HKT [INFO] Detected HK race day 2026-12-02 ST (9 races)
+2026-12-02 21:57:30 HKT [INFO] Race day 2026-12-02 HV first post 2026-12-02 18:40 — start monitor
+2026-12-02 21:57:30 HKT [INFO] Detected HK race day 2026-12-02 ST (9 races)
+2026-12-02 21:57:31 HKT [INFO] High-frequency monitor start 2026-12-02 HV interval=10s until 2026-12-02 23:15:00
+2026-12-02 21:59:02 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-02 21:59:13 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-02 21:59:24 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-02 21:59:35 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
