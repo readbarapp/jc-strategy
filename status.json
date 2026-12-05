@@ -1,16 +1,16 @@
 {
   "state": "idle",
-  "hk_time": "2026-12-05 16:38:28",
-  "is_race_day": false,
-  "venue": "",
-  "race_date": "2026-12-05",
+  "hk_time": "2026-12-06 01:37:03",
+  "is_race_day": true,
+  "venue": "ST",
+  "race_date": "2026-12-06",
   "races_monitored_today": [
     8,
     9
   ],
-  "last_sync": "2026-12-05 16:38:28",
-  "last_message": "今日香港無賽馬日",
+  "last_sync": "2026-12-06 01:37:02",
+  "last_message": "偵測到 ST 賽馬日，第一場 2026-12-06 12:45，監控窗 2026-12-06 12:25 開始；距離仍有 648 分鐘，稍後排程再啟動",
   "workflow": "hkjc_monitor",
   "error": "",
-  "updated_at": "2026-12-05T16:38:28+08:00"
+  "updated_at": "2026-12-06T01:37:03+08:00"
 }
