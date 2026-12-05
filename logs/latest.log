@@ -2687,3 +2687,6 @@
 2026-12-06 01:37:02 HKT [INFO] scraper_runner command=auto date=2026-12-06 tz=Asia/Hong_Kong
 2026-12-06 01:37:03 HKT [INFO] Detected HK race day 2026-12-06 ST (11 races)
 2026-12-06 01:37:03 HKT [INFO] 偵測到 ST 賽馬日，第一場 2026-12-06 12:45，監控窗 2026-12-06 12:25 開始；距離仍有 648 分鐘，稍後排程再啟動
+2026-12-06 06:43:03 HKT [INFO] scraper_runner command=auto date=2026-12-06 tz=Asia/Hong_Kong
+2026-12-06 06:43:03 HKT [INFO] Detected HK race day 2026-12-06 ST (11 races)
+2026-12-06 06:43:03 HKT [INFO] 偵測到 ST 賽馬日，第一場 2026-12-06 12:45，監控窗 2026-12-06 12:25 開始；距離仍有 342 分鐘，稍後排程再啟動
