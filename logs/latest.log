@@ -3133,3 +3133,18 @@
 2026-12-06 18:21:28 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 2026-12-06 18:21:29 HKT [INFO] Wrote 14 checkpoint rows from 14 ticks (races=[8, 9, 10, 11])
 2026-12-06 18:23:02 HKT [INFO] Pushed data commit to main
+2026-12-06 18:25:05 HKT [INFO] Pushed data commit to main
+2026-12-06 18:25:36 HKT [INFO] All remaining races cancelled or resulted — stop odds loop
+2026-12-06 18:25:36 HKT [INFO] Odds loop finished — harvesting official results
+2026-12-06 18:25:39 HKT [INFO] Results R1: 12 runners
+2026-12-06 18:25:44 HKT [INFO] Results R2: 14 runners
+2026-12-06 18:25:47 HKT [INFO] Results R3: 12 runners
+2026-12-06 18:25:49 HKT [INFO] Results R4: 12 runners
+2026-12-06 18:25:50 HKT [INFO] Results R5: 14 runners
+2026-12-06 18:25:51 HKT [INFO] Results R6: 14 runners
+2026-12-06 18:25:53 HKT [INFO] Results R7: 14 runners
+2026-12-06 18:25:55 HKT [INFO] Results R8: 14 runners
+2026-12-06 18:25:56 HKT [INFO] Results R9: 11 runners
+2026-12-06 18:25:59 HKT [INFO] Results R10: 14 runners
+2026-12-06 18:26:00 HKT [INFO] Results R11: 1 runners
+2026-12-06 18:26:00 HKT [INFO] Backfilled 36 T-0 rows from official SP
