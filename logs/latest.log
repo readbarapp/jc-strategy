@@ -2900,3 +2900,11 @@
 2026-12-06 17:21:57 HKT [INFO] Pushed data commit to main
 2026-12-06 17:24:00 HKT [INFO] Pushed data commit to main
 2026-12-06 17:26:03 HKT [INFO] Pushed data commit to main
+2026-12-06 17:28:06 HKT [INFO] Pushed data commit to main
+2026-12-06 17:29:07 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-06 17:29:19 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-06 17:29:31 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-06 17:29:42 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-06 17:29:54 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-06 17:30:06 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-06 17:30:06 HKT [INFO] Wrote 14 checkpoint rows from 14 ticks (races=[8, 9, 10])
