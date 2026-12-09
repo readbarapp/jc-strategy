@@ -1,8 +1,4 @@
-2026-11-16 12:00:00 HKT [INFO] HKJC Quant Desk 待命（Asia/Hong_Kong）
-2026-11-16 12:00:00 HKT [INFO] 示範歷史數據已載入 data/odds_snapshots.csv 與 data/race_results.csv
-2026-11-16 12:00:00 HKT [INFO] 透過 GitHub Pages「系統狀態」分頁可觸發 hkjc_monitor.yml
-2026-11-16 12:00:00 HKT [INFO] 今日若為香港賽馬日，Actions 會以 10 秒間隔捕捉 T-15 … T-0 賠率走勢
-2026-11-16 14:16:09 HKT [INFO] scraper_runner command=results date=2026-11-16 tz=Asia/Hong_Kong
+[log truncated]
 2026-11-16 14:16:11 HKT [INFO] No Hong Kong race meeting on 2026-11-16
 2026-11-16 14:16:11 HKT [INFO] No meeting for results harvest
 2026-11-16 15:22:37 HKT [INFO] scraper_runner command=auto date=2026-11-16 tz=Asia/Hong_Kong
@@ -3792,3 +3788,16 @@
 2026-12-09 22:56:25 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 2026-12-09 22:56:25 HKT [INFO] Wrote 12 checkpoint rows from 12 ticks (races=[4, 5, 6, 7, 8, 9])
 2026-12-09 22:57:07 HKT [INFO] Pushed data commit to main
+2026-12-09 22:59:10 HKT [INFO] Pushed data commit to main
+2026-12-09 23:00:50 HKT [INFO] All remaining races cancelled or resulted — stop odds loop
+2026-12-09 23:00:50 HKT [INFO] Odds loop finished — harvesting official results
+2026-12-09 23:00:51 HKT [INFO] Results R1: 12 runners
+2026-12-09 23:00:51 HKT [INFO] Results R2: 12 runners
+2026-12-09 23:00:52 HKT [INFO] Results R3: 12 runners
+2026-12-09 23:00:53 HKT [INFO] Results R4: 12 runners
+2026-12-09 23:00:53 HKT [INFO] Results R5: 12 runners
+2026-12-09 23:00:54 HKT [INFO] Results R6: 12 runners
+2026-12-09 23:00:55 HKT [INFO] Results R7: 12 runners
+2026-12-09 23:00:55 HKT [INFO] Results R8: 12 runners
+2026-12-09 23:00:58 HKT [INFO] Results R9: 4 runners
+2026-12-09 23:00:59 HKT [INFO] Backfilled 21 T-0 rows from official SP
