@@ -1,13 +1,4 @@
 [log truncated]
-2026-11-21 00:47:52 HKT [INFO] No Hong Kong race meeting on 2026-11-20
-2026-11-21 00:47:52 HKT [INFO] No meeting for results harvest
-2026-11-21 01:14:49 HKT [INFO] scraper_runner command=auto date=2026-11-21 tz=Asia/Hong_Kong
-2026-11-21 01:14:51 HKT [INFO] No Hong Kong race meeting on 2026-11-21
-2026-11-21 01:14:51 HKT [INFO] 今日香港無賽馬日
-2026-11-21 09:58:43 HKT [INFO] scraper_runner command=auto date=2026-11-21 tz=Asia/Hong_Kong
-2026-11-21 09:58:46 HKT [INFO] No Hong Kong race meeting on 2026-11-21
-2026-11-21 09:58:46 HKT [INFO] 今日香港無賽馬日
-2026-11-21 10:44:13 HKT [INFO] scraper_runner command=auto date=2026-11-21 tz=Asia/Hong_Kong
 2026-11-21 10:44:16 HKT [INFO] No Hong Kong race meeting on 2026-11-21
 2026-11-21 10:44:16 HKT [INFO] 今日香港無賽馬日
 2026-11-21 11:40:16 HKT [INFO] scraper_runner command=auto date=2026-11-21 tz=Asia/Hong_Kong
@@ -3639,3 +3630,10 @@
 2026-12-13 15:25:32 HKT [INFO] Wrote 14 checkpoint rows from 14 ticks (races=[5, 6])
 2026-12-13 15:25:42 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 2026-12-13 15:25:43 HKT [INFO] Wrote 14 checkpoint rows from 14 ticks (races=[5, 6])
+2026-12-13 15:25:44 HKT [INFO] Pushed data commit to main
+2026-12-13 15:25:55 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-13 15:25:56 HKT [INFO] Wrote 14 checkpoint rows from 14 ticks (races=[5, 6])
+2026-12-13 15:26:08 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-13 15:26:08 HKT [INFO] Wrote 14 checkpoint rows from 14 ticks (races=[5, 6])
+2026-12-13 15:26:19 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-13 15:26:20 HKT [INFO] Wrote 14 checkpoint rows from 14 ticks (races=[5, 6])
