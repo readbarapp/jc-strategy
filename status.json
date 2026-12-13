@@ -1,20 +1,13 @@
 {
-  "state": "idle",
-  "hk_time": "2026-12-13 08:20:57",
+  "state": "running",
+  "hk_time": "2026-12-13 14:31:01",
   "is_race_day": true,
   "venue": "ST",
   "race_date": "2026-12-13",
-  "races_monitored_today": [
-    4,
-    5,
-    6,
-    7,
-    8,
-    9
-  ],
-  "last_sync": "2026-12-13 08:20:56",
-  "last_message": "偵測到 ST 賽馬日，第一場 2026-12-13 12:25，監控窗 2026-12-13 12:05 開始；距離仍有 224 分鐘，稍後排程再啟動",
+  "races_monitored_today": [],
+  "last_sync": "2026-12-13 14:31:01",
+  "last_message": "已監控場次 —",
   "workflow": "hkjc_monitor",
   "error": "",
-  "updated_at": "2026-12-13T08:20:57+08:00"
+  "updated_at": "2026-12-13T14:31:01+08:00"
 }
