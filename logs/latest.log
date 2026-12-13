@@ -1,30 +1,4 @@
 [log truncated]
-2026-11-18 20:38:27 HKT [INFO] Wrote 12 odds rows (races=[1, 2, 3, 4, 5, 6, 7, 8, 9])
-2026-11-18 20:39:28 HKT [INFO] Pushed data commit to main
-2026-11-18 20:39:39 HKT [INFO] Wrote 12 odds rows (races=[1, 2, 3, 4, 5, 6, 7, 8, 9])
-2026-11-18 20:41:37 HKT [INFO] Pushed data commit to main
-2026-11-18 20:43:47 HKT [INFO] Pushed data commit to main
-2026-11-18 20:45:52 HKT [INFO] Pushed data commit to main
-2026-11-18 20:47:59 HKT [INFO] Pushed data commit to main
-2026-11-18 20:50:07 HKT [INFO] Pushed data commit to main
-2026-11-18 20:52:12 HKT [INFO] Pushed data commit to main
-2026-11-18 20:54:19 HKT [INFO] Wrote 12 odds rows (races=[1, 2, 3, 4, 5, 6, 7, 8, 9])
-2026-11-18 20:54:21 HKT [INFO] Pushed data commit to main
-2026-11-18 20:56:27 HKT [INFO] Pushed data commit to main
-2026-11-18 20:58:33 HKT [INFO] Pushed data commit to main
-2026-11-18 20:59:19 HKT [INFO] Wrote 12 odds rows (races=[1, 2, 3, 4, 5, 6, 7, 8, 9])
-2026-11-18 21:00:40 HKT [INFO] Pushed data commit to main
-2026-11-18 21:02:47 HKT [INFO] Pushed data commit to main
-2026-11-18 21:04:17 HKT [INFO] Wrote 12 odds rows (races=[1, 2, 3, 4, 5, 6, 7, 8, 9])
-2026-11-18 21:04:53 HKT [INFO] Pushed data commit to main
-2026-11-18 21:07:00 HKT [INFO] Pushed data commit to main
-2026-11-18 21:08:19 HKT [INFO] Wrote 12 odds rows (races=[1, 2, 3, 4, 5, 6, 7, 8, 9])
-2026-11-18 21:09:08 HKT [INFO] Pushed data commit to main
-2026-11-18 21:09:41 HKT [INFO] Wrote 12 odds rows (races=[1, 2, 3, 4, 5, 6, 7, 8, 9])
-2026-11-18 21:11:13 HKT [INFO] Pushed data commit to main
-2026-11-18 21:13:20 HKT [INFO] Pushed data commit to main
-2026-11-18 21:15:26 HKT [INFO] Pushed data commit to main
-2026-11-18 21:17:32 HKT [INFO] Pushed data commit to main
 2026-11-18 21:19:38 HKT [INFO] Pushed data commit to main
 2026-11-18 21:21:44 HKT [INFO] Pushed data commit to main
 2026-11-18 21:23:50 HKT [INFO] Pushed data commit to main
@@ -3734,3 +3708,20 @@
 2026-12-13 14:49:30 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 2026-12-13 14:49:41 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 2026-12-13 14:49:53 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-13 14:49:55 HKT [INFO] Pushed data commit to main
+2026-12-13 14:50:06 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-13 14:50:06 HKT [INFO] Wrote 9 checkpoint rows from 9 ticks (races=[5])
+2026-12-13 14:50:17 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-13 14:50:18 HKT [INFO] Wrote 9 checkpoint rows from 9 ticks (races=[5])
+2026-12-13 14:50:30 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-13 14:50:30 HKT [INFO] Wrote 9 checkpoint rows from 9 ticks (races=[5])
+2026-12-13 14:50:41 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-13 14:50:41 HKT [INFO] Wrote 9 checkpoint rows from 9 ticks (races=[5])
+2026-12-13 14:50:52 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-13 14:50:53 HKT [INFO] Wrote 9 checkpoint rows from 9 ticks (races=[5])
+2026-12-13 14:51:04 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-13 14:51:05 HKT [INFO] Wrote 9 checkpoint rows from 9 ticks (races=[5])
+2026-12-13 14:51:16 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-13 14:51:17 HKT [INFO] Wrote 9 checkpoint rows from 9 ticks (races=[5])
+2026-12-13 14:51:28 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-13 14:51:28 HKT [INFO] Wrote 9 checkpoint rows from 9 ticks (races=[5])
