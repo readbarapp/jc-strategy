@@ -1,8 +1,4 @@
 [log truncated]
-2026-11-17 00:30:27 HKT [INFO] No Hong Kong race meeting on 2026-11-17
-2026-11-17 00:30:27 HKT [INFO] No meeting on 2026-11-17 — trying results for 2026-11-16
-2026-11-17 00:30:29 HKT [INFO] No Hong Kong race meeting on 2026-11-16
-2026-11-17 00:30:29 HKT [INFO] No meeting for results harvest
 2026-11-17 01:30:06 HKT [INFO] scraper_runner command=auto date=2026-11-17 tz=Asia/Hong_Kong
 2026-11-17 01:30:08 HKT [INFO] No Hong Kong race meeting on 2026-11-17
 2026-11-17 01:30:08 HKT [INFO] 今日香港無賽馬日
@@ -3803,3 +3799,6 @@
 2026-12-12 16:15:46 HKT [INFO] scraper_runner command=auto date=2026-12-12 tz=Asia/Hong_Kong
 2026-12-12 16:15:48 HKT [INFO] No Hong Kong race meeting on 2026-12-12
 2026-12-12 16:15:48 HKT [INFO] 今日香港無賽馬日
+2026-12-13 08:20:56 HKT [INFO] scraper_runner command=auto date=2026-12-13 tz=Asia/Hong_Kong
+2026-12-13 08:20:57 HKT [INFO] Detected HK race day 2026-12-13 ST (10 races)
+2026-12-13 08:20:57 HKT [INFO] 偵測到 ST 賽馬日，第一場 2026-12-13 12:25，監控窗 2026-12-13 12:05 開始；距離仍有 224 分鐘，稍後排程再啟動
