@@ -1,22 +1,4 @@
 [log truncated]
-2026-11-18 12:24:40 HKT [INFO] scraper_runner command=auto date=2026-11-18 tz=Asia/Hong_Kong
-2026-11-18 12:24:41 HKT [INFO] Detected HK race day 2026-11-18 ST (9 races)
-2026-11-18 12:24:41 HKT [INFO] 偵測到 HV 賽馬日，第一場 2026-11-18 18:40，監控窗 2026-11-18 18:20 開始；距離仍有 355 分鐘，稍後排程再啟動
-2026-11-18 13:27:56 HKT [INFO] scraper_runner command=auto date=2026-11-18 tz=Asia/Hong_Kong
-2026-11-18 13:27:57 HKT [INFO] Detected HK race day 2026-11-18 ST (9 races)
-2026-11-18 13:27:57 HKT [INFO] 偵測到 HV 賽馬日，第一場 2026-11-18 18:40，監控窗 2026-11-18 18:20 開始；距離仍有 292 分鐘，稍後排程再啟動
-2026-11-18 14:29:38 HKT [INFO] scraper_runner command=auto date=2026-11-18 tz=Asia/Hong_Kong
-2026-11-18 14:29:39 HKT [INFO] Detected HK race day 2026-11-18 ST (9 races)
-2026-11-18 14:29:39 HKT [INFO] 偵測到 HV 賽馬日，第一場 2026-11-18 18:40，監控窗 2026-11-18 18:20 開始；距離仍有 230 分鐘，稍後排程再啟動
-2026-11-18 15:49:04 HKT [INFO] scraper_runner command=auto date=2026-11-18 tz=Asia/Hong_Kong
-2026-11-18 15:49:05 HKT [INFO] Detected HK race day 2026-11-18 ST (9 races)
-2026-11-18 15:49:05 HKT [INFO] 偵測到 HV 賽馬日，第一場 2026-11-18 18:40，監控窗 2026-11-18 18:20 開始；距離仍有 151 分鐘，稍後排程再啟動
-2026-11-18 16:50:15 HKT [INFO] scraper_runner command=auto date=2026-11-18 tz=Asia/Hong_Kong
-2026-11-18 16:50:16 HKT [INFO] Detected HK race day 2026-11-18 ST (9 races)
-2026-11-18 16:50:16 HKT [INFO] 偵測到 HV 賽馬日，第一場 2026-11-18 18:40，監控窗 2026-11-18 18:20 開始；距離仍有 90 分鐘，稍後排程再啟動
-2026-11-18 17:47:59 HKT [INFO] scraper_runner command=auto date=2026-11-18 tz=Asia/Hong_Kong
-2026-11-18 17:48:00 HKT [INFO] Detected HK race day 2026-11-18 ST (9 races)
-2026-11-18 17:48:00 HKT [INFO] Race day 2026-11-18 HV first post 2026-11-18 18:40 — start monitor
 2026-11-18 17:48:00 HKT [INFO] Detected HK race day 2026-11-18 ST (9 races)
 2026-11-18 17:48:00 HKT [INFO] Waiting until 2026-11-18 18:20:00 HKT before high-frequency capture
 2026-11-18 18:20:00 HKT [INFO] High-frequency monitor start 2026-11-18 HV interval=10s until 2026-11-18 23:15:00
@@ -3780,3 +3762,16 @@
 2026-12-13 14:38:54 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 2026-12-13 14:39:06 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 2026-12-13 14:39:18 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-13 14:39:20 HKT [INFO] Pushed data commit to main
+2026-12-13 14:39:30 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-13 14:39:42 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-13 14:39:53 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-13 14:40:05 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-13 14:40:05 HKT [INFO] Wrote 9 checkpoint rows from 9 ticks (races=[5])
+2026-12-13 14:40:15 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-13 14:40:26 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-13 14:40:38 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-13 14:40:49 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-13 14:41:01 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-13 14:41:13 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-13 14:41:24 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
