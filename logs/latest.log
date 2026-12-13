@@ -1,29 +1,4 @@
 [log truncated]
-2026-11-18 22:48:16 HKT [INFO] Wrote 12 odds rows (races=[1, 2, 3, 4, 5, 6, 7, 8, 9])
-2026-11-18 22:48:39 HKT [INFO] Pushed data commit to main
-2026-11-18 22:49:31 HKT [INFO] Wrote 12 odds rows (races=[1, 2, 3, 4, 5, 6, 7, 8, 9])
-2026-11-18 22:50:46 HKT [INFO] Pushed data commit to main
-2026-11-18 22:52:53 HKT [INFO] Pushed data commit to main
-2026-11-18 22:55:00 HKT [INFO] Pushed data commit to main
-2026-11-18 22:55:21 HKT [INFO] All remaining races cancelled or resulted — stop odds loop
-2026-11-18 22:55:21 HKT [INFO] Odds loop finished — harvesting official results
-2026-11-18 22:55:23 HKT [INFO] Results R1: 12 runners
-2026-11-18 22:55:24 HKT [INFO] Results R2: 12 runners
-2026-11-18 22:55:26 HKT [INFO] Results R3: 12 runners
-2026-11-18 22:55:27 HKT [INFO] Results R4: 12 runners
-2026-11-18 22:55:29 HKT [INFO] Results R5: 12 runners
-2026-11-18 22:55:30 HKT [INFO] Results R6: 12 runners
-2026-11-18 22:55:34 HKT [INFO] Results R7: 12 runners
-2026-11-18 22:55:35 HKT [INFO] Results R8: 12 runners
-2026-11-18 22:55:36 HKT [INFO] Results R9: 4 runners
-2026-11-18 23:21:28 HKT [INFO] scraper_runner command=auto date=2026-11-18 tz=Asia/Hong_Kong
-2026-11-18 23:21:33 HKT [INFO] Detected HK race day 2026-11-18 ST (9 races)
-2026-11-18 23:21:33 HKT [INFO] Detected HK race day 2026-11-18 ST (9 races)
-2026-11-18 23:21:33 HKT [INFO] Results R1: 12 runners
-2026-11-18 23:21:35 HKT [INFO] Results R2: 12 runners
-2026-11-18 23:21:36 HKT [INFO] Results R3: 12 runners
-2026-11-18 23:21:36 HKT [INFO] Results R4: 12 runners
-2026-11-18 23:21:37 HKT [INFO] Results R5: 12 runners
 2026-11-18 23:21:38 HKT [INFO] Results R6: 12 runners
 2026-11-18 23:21:39 HKT [INFO] Results R7: 12 runners
 2026-11-18 23:21:41 HKT [INFO] Results R8: 12 runners
@@ -3703,3 +3678,16 @@
 2026-12-13 15:12:38 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 2026-12-13 15:12:49 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 2026-12-13 15:13:00 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-13 15:13:02 HKT [INFO] Pushed data commit to main
+2026-12-13 15:13:12 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-13 15:13:24 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-13 15:13:36 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-13 15:13:47 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-13 15:13:57 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-13 15:14:09 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-13 15:14:21 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-13 15:14:32 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-13 15:14:43 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-13 15:14:54 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-13 15:15:05 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-13 15:15:06 HKT [INFO] Wrote 14 checkpoint rows from 14 ticks (races=[5, 6])
