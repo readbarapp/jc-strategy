@@ -1,9 +1,4 @@
 [log truncated]
-2026-11-22 21:48:11 HKT [INFO] Detected HK race day 2026-11-22 ST (11 races)
-2026-11-22 21:48:12 HKT [INFO] Results R1: 14 runners
-2026-11-22 21:48:12 HKT [INFO] Results R2: 14 runners
-2026-11-22 21:48:14 HKT [INFO] Results R3: 14 runners
-2026-11-22 21:48:16 HKT [INFO] Results R4: 14 runners
 2026-11-22 21:48:18 HKT [INFO] Results R5: 14 runners
 2026-11-22 21:48:21 HKT [INFO] Results R6: 12 runners
 2026-11-22 21:48:21 HKT [INFO] Results R7: 6 runners
@@ -3620,3 +3615,6 @@
 2026-12-16 22:50:58 HKT [INFO] Wrote 12 checkpoint rows from 12 ticks (races=[4, 5, 6, 7, 8, 9])
 2026-12-16 22:51:10 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 2026-12-16 22:51:11 HKT [INFO] Wrote 12 checkpoint rows from 12 ticks (races=[4, 5, 6, 7, 8, 9])
+2026-12-16 22:51:13 HKT [INFO] Pushed data commit to main
+2026-12-16 22:51:24 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-16 22:51:24 HKT [INFO] Wrote 12 checkpoint rows from 12 ticks (races=[4, 5, 6, 7, 8, 9])
