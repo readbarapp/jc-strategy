@@ -1,7 +1,4 @@
 [log truncated]
-2026-11-22 14:21:01 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-2026-11-22 14:21:12 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-2026-11-22 14:21:13 HKT [INFO] Pushed data commit to main
 2026-11-22 14:21:24 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 2026-11-22 14:21:34 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 2026-11-22 14:21:44 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
@@ -3646,3 +3643,6 @@
 2026-12-16 03:55:29 HKT [INFO] scraper_runner command=auto date=2026-12-16 tz=Asia/Hong_Kong
 2026-12-16 03:55:30 HKT [INFO] Detected HK race day 2026-12-16 ST (9 races)
 2026-12-16 03:55:30 HKT [INFO] 偵測到 HV 賽馬日，第一場 2026-12-16 18:40，監控窗 2026-12-16 18:20 開始；距離仍有 865 分鐘，稍後排程再啟動
+2026-12-16 15:43:04 HKT [INFO] scraper_runner command=auto date=2026-12-16 tz=Asia/Hong_Kong
+2026-12-16 15:43:05 HKT [INFO] Detected HK race day 2026-12-16 ST (9 races)
+2026-12-16 15:43:05 HKT [INFO] 偵測到 HV 賽馬日，第一場 2026-12-16 18:40，監控窗 2026-12-16 18:20 開始；距離仍有 157 分鐘，稍後排程再啟動
