@@ -1,17 +1,18 @@
 {
   "state": "running",
-  "hk_time": "2026-12-16 21:28:58",
+  "hk_time": "2026-12-16 21:31:05",
   "is_race_day": true,
   "venue": "HV",
   "race_date": "2026-12-16",
   "races_monitored_today": [
     4,
     5,
-    6
+    6,
+    7
   ],
-  "last_sync": "2026-12-16 21:28:58",
-  "last_message": "已監控場次 [4, 5, 6]",
+  "last_sync": "2026-12-16 21:31:05",
+  "last_message": "已監控場次 [4, 5, 6, 7]",
   "workflow": "hkjc_monitor",
   "error": "",
-  "updated_at": "2026-12-16T21:28:58+08:00"
+  "updated_at": "2026-12-16T21:31:05+08:00"
 }
