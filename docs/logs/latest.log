@@ -1,7 +1,4 @@
 [log truncated]
-2026-11-23 00:35:10 HKT [INFO] scraper_runner command=auto date=2026-11-23 tz=Asia/Hong_Kong
-2026-11-23 00:35:14 HKT [INFO] No Hong Kong race meeting on 2026-11-23
-2026-11-23 00:35:14 HKT [INFO] No meeting on 2026-11-23 — trying results for 2026-11-22
 2026-11-23 00:35:15 HKT [INFO] Detected HK race day 2026-11-22 ST (11 races)
 2026-11-23 00:35:16 HKT [INFO] Results R1: 14 runners
 2026-11-23 00:35:17 HKT [INFO] Results R2: 14 runners
@@ -3615,3 +3612,6 @@
 2026-12-18 04:37:26 HKT [INFO] scraper_runner command=auto date=2026-12-18 tz=Asia/Hong_Kong
 2026-12-18 04:37:28 HKT [INFO] No Hong Kong race meeting on 2026-12-18
 2026-12-18 04:37:28 HKT [INFO] 今日香港無賽馬日
+2026-12-18 14:03:27 HKT [INFO] scraper_runner command=auto date=2026-12-18 tz=Asia/Hong_Kong
+2026-12-18 14:03:29 HKT [INFO] No Hong Kong race meeting on 2026-12-18
+2026-12-18 14:03:29 HKT [INFO] 今日香港無賽馬日
