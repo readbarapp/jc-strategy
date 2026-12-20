@@ -1,19 +1,4 @@
 [log truncated]
-2026-11-29 18:24:37 HKT [INFO] Pushed data commit to main
-2026-11-29 18:25:17 HKT [INFO] All remaining races cancelled or resulted — stop odds loop
-2026-11-29 18:25:17 HKT [INFO] Odds loop finished — harvesting official results
-2026-11-29 18:25:18 HKT [INFO] Results R1: 14 runners
-2026-11-29 18:25:20 HKT [INFO] Results R2: 12 runners
-2026-11-29 18:25:21 HKT [INFO] Results R3: 12 runners
-2026-11-29 18:25:23 HKT [INFO] Results R4: 14 runners
-2026-11-29 18:25:25 HKT [INFO] Results R5: 10 runners
-2026-11-29 18:25:26 HKT [INFO] Results R6: 14 runners
-2026-11-29 18:25:27 HKT [INFO] Results R7: 13 runners
-2026-11-29 18:25:31 HKT [INFO] Results R8: 12 runners
-2026-11-29 18:25:35 HKT [INFO] Results R9: 14 runners
-2026-11-29 18:25:36 HKT [INFO] Results R10: 14 runners
-2026-11-29 18:25:37 HKT [ERROR] results R11: AttributeError: 'str' object has no attribute 'get'
-2026-11-29 18:25:37 HKT [INFO] Backfilled 45 T-0 rows from official SP
 2026-11-30 01:02:22 HKT [INFO] scraper_runner command=auto date=2026-11-30 tz=Asia/Hong_Kong
 2026-11-30 01:02:24 HKT [INFO] No Hong Kong race meeting on 2026-11-30
 2026-11-30 01:02:24 HKT [INFO] 今日香港無賽馬日
@@ -3558,3 +3543,11 @@
 2026-12-20 16:16:42 HKT [INFO] Pushed data commit to main
 2026-12-20 16:18:44 HKT [INFO] Pushed data commit to main
 2026-12-20 16:20:47 HKT [INFO] Pushed data commit to main
+2026-12-20 16:22:49 HKT [INFO] Pushed data commit to main
+2026-12-20 16:24:01 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-20 16:24:13 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-20 16:24:25 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-20 16:24:36 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-20 16:24:48 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-20 16:25:01 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-20 16:25:01 HKT [INFO] Wrote 14 checkpoint rows from 14 ticks (races=[4, 5, 6, 7, 8, 9])
