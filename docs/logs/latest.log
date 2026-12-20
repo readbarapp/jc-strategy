@@ -1,13 +1,4 @@
 [log truncated]
-2026-12-06 16:35:05 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-2026-12-06 16:35:06 HKT [INFO] Wrote 14 checkpoint rows from 14 ticks (races=[8])
-2026-12-06 16:35:17 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-2026-12-06 16:35:19 HKT [INFO] Wrote 14 checkpoint rows from 14 ticks (races=[8])
-2026-12-06 16:35:29 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-2026-12-06 16:35:29 HKT [INFO] Wrote 14 checkpoint rows from 14 ticks (races=[8])
-2026-12-06 16:35:40 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-2026-12-06 16:35:40 HKT [INFO] Wrote 14 checkpoint rows from 14 ticks (races=[8])
-2026-12-06 16:35:50 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 2026-12-06 16:35:51 HKT [INFO] Wrote 14 checkpoint rows from 14 ticks (races=[8])
 2026-12-06 16:36:02 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 2026-12-06 16:36:02 HKT [INFO] Wrote 14 checkpoint rows from 14 ticks (races=[8])
@@ -3541,3 +3532,18 @@
 2026-12-20 19:24:34 HKT [INFO] Results R10: 12 runners
 2026-12-20 19:24:35 HKT [INFO] Results R11: 14 runners
 2026-12-20 19:24:35 HKT [INFO] Backfilled 12 T-0 rows from official SP
+2026-12-21 00:15:52 HKT [INFO] scraper_runner command=auto date=2026-12-21 tz=Asia/Hong_Kong
+2026-12-21 00:15:55 HKT [INFO] No Hong Kong race meeting on 2026-12-21
+2026-12-21 00:15:55 HKT [INFO] No meeting on 2026-12-21 — trying results for 2026-12-20
+2026-12-21 00:15:56 HKT [INFO] Detected HK race day 2026-12-20 ST (11 races)
+2026-12-21 00:15:57 HKT [INFO] Results R1: 14 runners
+2026-12-21 00:16:00 HKT [INFO] Results R2: 14 runners
+2026-12-21 00:16:04 HKT [INFO] Results R3: 14 runners
+2026-12-21 00:16:06 HKT [INFO] Results R4: 12 runners
+2026-12-21 00:16:07 HKT [INFO] Results R5: 12 runners
+2026-12-21 00:16:09 HKT [INFO] Results R6: 14 runners
+2026-12-21 00:16:14 HKT [INFO] Results R7: 14 runners
+2026-12-21 00:16:15 HKT [INFO] Results R8: 14 runners
+2026-12-21 00:16:19 HKT [INFO] Results R9: 14 runners
+2026-12-21 00:16:20 HKT [INFO] Results R10: 12 runners
+2026-12-21 00:16:22 HKT [INFO] Results R11: 14 runners
