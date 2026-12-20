@@ -1,20 +1,4 @@
 [log truncated]
-2026-11-23 15:05:29 HKT [INFO] No Hong Kong race meeting on 2026-11-23
-2026-11-23 15:05:29 HKT [INFO] 今日香港無賽馬日
-2026-11-23 16:54:20 HKT [INFO] scraper_runner command=auto date=2026-11-23 tz=Asia/Hong_Kong
-2026-11-23 16:54:22 HKT [INFO] No Hong Kong race meeting on 2026-11-23
-2026-11-23 16:54:22 HKT [INFO] 今日香港無賽馬日
-2026-11-23 18:02:04 HKT [INFO] scraper_runner command=auto date=2026-11-23 tz=Asia/Hong_Kong
-2026-11-23 18:02:08 HKT [INFO] No Hong Kong race meeting on 2026-11-23
-2026-11-23 18:02:08 HKT [INFO] 今日香港無賽馬日
-2026-11-23 19:24:57 HKT [INFO] scraper_runner command=auto date=2026-11-23 tz=Asia/Hong_Kong
-2026-11-23 19:25:00 HKT [INFO] No Hong Kong race meeting on 2026-11-23
-2026-11-23 19:25:00 HKT [INFO] 今日香港無賽馬日
-2026-11-23 20:23:00 HKT [INFO] scraper_runner command=auto date=2026-11-23 tz=Asia/Hong_Kong
-2026-11-23 20:23:03 HKT [INFO] No Hong Kong race meeting on 2026-11-23
-2026-11-23 20:23:03 HKT [INFO] 今日香港無賽馬日
-2026-11-23 21:50:31 HKT [INFO] scraper_runner command=auto date=2026-11-23 tz=Asia/Hong_Kong
-2026-11-23 21:50:34 HKT [INFO] No Hong Kong race meeting on 2026-11-23
 2026-11-23 21:50:34 HKT [INFO] 今日香港無賽馬日
 2026-11-23 22:51:16 HKT [INFO] scraper_runner command=auto date=2026-11-23 tz=Asia/Hong_Kong
 2026-11-23 22:51:18 HKT [INFO] No Hong Kong race meeting on 2026-11-23
@@ -3611,3 +3595,13 @@
 2026-12-20 03:51:59 HKT [INFO] scraper_runner command=auto date=2026-12-20 tz=Asia/Hong_Kong
 2026-12-20 03:52:00 HKT [INFO] Detected HK race day 2026-12-20 ST (11 races)
 2026-12-20 03:52:00 HKT [INFO] 偵測到 ST 賽馬日，第一場 2026-12-20 12:30，監控窗 2026-12-20 12:10 開始；距離仍有 498 分鐘，稍後排程再啟動
+2026-12-20 13:47:40 HKT [INFO] scraper_runner command=auto date=2026-12-20 tz=Asia/Hong_Kong
+2026-12-20 13:47:41 HKT [INFO] Detected HK race day 2026-12-20 ST (11 races)
+2026-12-20 13:47:41 HKT [INFO] Race day 2026-12-20 ST first post 2026-12-20 12:30 — start monitor
+2026-12-20 13:47:41 HKT [INFO] Detected HK race day 2026-12-20 ST (11 races)
+2026-12-20 13:47:41 HKT [INFO] High-frequency monitor start 2026-12-20 ST interval=10s until 2026-12-20 18:15:00
+2026-12-20 13:49:02 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-20 13:49:14 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-20 13:49:25 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-20 13:49:36 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-20 13:49:48 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
