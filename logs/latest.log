@@ -1,10 +1,4 @@
 [log truncated]
-2026-12-06 17:31:50 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-2026-12-06 17:32:02 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-2026-12-06 17:32:13 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-2026-12-06 17:32:15 HKT [INFO] Pushed data commit to main
-2026-12-06 17:32:25 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-2026-12-06 17:32:37 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 2026-12-06 17:32:48 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 2026-12-06 17:33:00 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 2026-12-06 17:33:11 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
@@ -3553,3 +3547,15 @@
 2026-12-23 22:51:20 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 2026-12-23 22:51:21 HKT [INFO] Wrote 12 checkpoint rows from 12 ticks (races=[9])
 2026-12-23 22:52:14 HKT [INFO] Pushed data commit to main
+2026-12-23 22:54:17 HKT [INFO] Pushed data commit to main
+2026-12-23 22:55:58 HKT [INFO] All remaining races cancelled or resulted — stop odds loop
+2026-12-23 22:55:58 HKT [INFO] Odds loop finished — harvesting official results
+2026-12-23 22:55:58 HKT [INFO] Results R1: 12 runners
+2026-12-23 22:56:00 HKT [INFO] Results R2: 12 runners
+2026-12-23 22:56:01 HKT [INFO] Results R3: 12 runners
+2026-12-23 22:56:02 HKT [INFO] Results R4: 12 runners
+2026-12-23 22:56:03 HKT [INFO] Results R5: 12 runners
+2026-12-23 22:56:04 HKT [INFO] Results R6: 12 runners
+2026-12-23 22:56:06 HKT [INFO] Results R7: 12 runners
+2026-12-23 22:56:06 HKT [INFO] Results R8: 12 runners
+2026-12-23 22:56:07 HKT [ERROR] results R9: AttributeError: 'str' object has no attribute 'get'
