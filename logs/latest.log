@@ -1,23 +1,5 @@
 [log truncated]
-2026-12-06 17:10:43 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-2026-12-06 17:10:44 HKT [INFO] Wrote 11 checkpoint rows from 11 ticks (races=[8, 9])
-2026-12-06 17:10:55 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-2026-12-06 17:10:55 HKT [INFO] Wrote 11 checkpoint rows from 11 ticks (races=[8, 9])
-2026-12-06 17:11:07 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-2026-12-06 17:11:07 HKT [INFO] Wrote 11 checkpoint rows from 11 ticks (races=[8, 9])
-2026-12-06 17:11:09 HKT [INFO] Pushed data commit to main
-2026-12-06 17:11:20 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-2026-12-06 17:11:21 HKT [INFO] Wrote 11 checkpoint rows from 11 ticks (races=[8, 9])
-2026-12-06 17:13:13 HKT [INFO] Pushed data commit to main
-2026-12-06 17:15:47 HKT [INFO] Pushed data commit to main
-2026-12-06 17:17:50 HKT [INFO] Pushed data commit to main
-2026-12-06 17:19:53 HKT [INFO] Pushed data commit to main
-2026-12-06 17:21:57 HKT [INFO] Pushed data commit to main
-2026-12-06 17:24:00 HKT [INFO] Pushed data commit to main
-2026-12-06 17:26:03 HKT [INFO] Pushed data commit to main
-2026-12-06 17:28:06 HKT [INFO] Pushed data commit to main
-2026-12-06 17:29:07 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-2026-12-06 17:29:19 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+
 2026-12-06 17:29:31 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 2026-12-06 17:29:42 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 2026-12-06 17:29:54 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
@@ -3556,3 +3538,17 @@
 2026-12-23 22:47:33 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 2026-12-23 22:47:44 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 2026-12-23 22:47:55 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-23 22:47:59 HKT [INFO] Pushed data commit to main
+2026-12-23 22:48:09 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-23 22:48:20 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-23 22:48:31 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-23 22:48:43 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-23 22:48:53 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-23 22:49:05 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-23 22:49:06 HKT [INFO] Wrote 12 checkpoint rows from 12 ticks (races=[9])
+2026-12-23 22:49:16 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-23 22:49:27 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-23 22:49:38 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-23 22:49:49 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-23 22:50:00 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-23 22:50:01 HKT [INFO] Wrote 12 checkpoint rows from 12 ticks (races=[9])
