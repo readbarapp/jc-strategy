@@ -1,20 +1,4 @@
 [log truncated]
-2026-12-09 21:40:41 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-2026-12-09 21:40:41 HKT [INFO] Wrote 12 checkpoint rows from 12 ticks (races=[4, 5, 6, 7])
-2026-12-09 21:40:52 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-2026-12-09 21:40:53 HKT [INFO] Wrote 12 checkpoint rows from 12 ticks (races=[4, 5, 6, 7])
-2026-12-09 21:41:04 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-2026-12-09 21:41:05 HKT [INFO] Wrote 12 checkpoint rows from 12 ticks (races=[4, 5, 6, 7])
-2026-12-09 21:41:16 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-2026-12-09 21:41:16 HKT [INFO] Wrote 12 checkpoint rows from 12 ticks (races=[4, 5, 6, 7])
-2026-12-09 21:41:27 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-2026-12-09 21:41:28 HKT [INFO] Wrote 12 checkpoint rows from 12 ticks (races=[4, 5, 6, 7])
-2026-12-09 21:42:10 HKT [INFO] Pushed data commit to main
-2026-12-09 21:44:24 HKT [INFO] Pushed data commit to main
-2026-12-09 21:46:27 HKT [INFO] Pushed data commit to main
-2026-12-09 21:48:29 HKT [INFO] Pushed data commit to main
-2026-12-09 21:50:31 HKT [INFO] Pushed data commit to main
-2026-12-09 21:52:34 HKT [INFO] Pushed data commit to main
 2026-12-09 21:54:24 HKT [WARN] HKJC network ReadTimeout — backoff 8s
 2026-12-09 21:54:33 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 2026-12-09 21:54:44 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
@@ -3558,3 +3542,15 @@
 2026-12-26 17:31:58 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 2026-12-26 17:32:09 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 2026-12-26 17:32:20 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-26 17:32:23 HKT [INFO] Pushed data commit to main
+2026-12-26 17:32:33 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-26 17:32:45 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-26 17:32:56 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-26 17:33:07 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-26 17:33:18 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-26 17:33:29 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-26 17:33:40 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-26 17:33:51 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-26 17:34:02 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-26 17:34:13 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-26 17:34:24 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
