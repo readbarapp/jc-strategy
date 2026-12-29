@@ -1,9 +1,9 @@
 {
   "state": "idle",
-  "hk_time": "2026-12-30 00:06:23",
-  "is_race_day": true,
-  "venue": "HV",
-  "race_date": "2026-12-29",
+  "hk_time": "2026-12-30 06:15:21",
+  "is_race_day": false,
+  "venue": "",
+  "race_date": "2026-12-30",
   "races_monitored_today": [
     6,
     7,
@@ -12,9 +12,9 @@
     10,
     11
   ],
-  "last_sync": "2026-12-30 00:06:23",
-  "last_message": "賽果寫入 108 列",
+  "last_sync": "2026-12-30 06:15:21",
+  "last_message": "今日香港無賽馬日",
   "workflow": "hkjc_monitor",
   "error": "",
-  "updated_at": "2026-12-30T00:06:23+08:00"
+  "updated_at": "2026-12-30T06:15:21+08:00"
 }
