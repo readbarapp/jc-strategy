@@ -1,6 +1,4 @@
 [log truncated]
-2026-12-09 22:11:23 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-2026-12-09 22:11:24 HKT [INFO] Wrote 12 checkpoint rows from 12 ticks (races=[4, 5, 6, 7, 8])
 2026-12-09 22:12:06 HKT [INFO] Pushed data commit to main
 2026-12-09 22:14:08 HKT [INFO] Pushed data commit to main
 2026-12-09 22:17:01 HKT [INFO] Pushed data commit to main
@@ -3579,3 +3577,6 @@
 2026-12-29 02:20:34 HKT [INFO] scraper_runner command=auto date=2026-12-29 tz=Asia/Hong_Kong
 2026-12-29 02:20:35 HKT [INFO] Detected HK race day 2026-12-29 ST (9 races)
 2026-12-29 02:20:35 HKT [INFO] 偵測到 HV 賽馬日，第一場 2026-12-29 18:40，監控窗 2026-12-29 18:20 開始；距離仍有 959 分鐘，稍後排程再啟動
+2026-12-29 08:38:44 HKT [INFO] scraper_runner command=auto date=2026-12-29 tz=Asia/Hong_Kong
+2026-12-29 08:38:45 HKT [INFO] Detected HK race day 2026-12-29 ST (9 races)
+2026-12-29 08:38:45 HKT [INFO] 偵測到 HV 賽馬日，第一場 2026-12-29 18:40，監控窗 2026-12-29 18:20 開始；距離仍有 581 分鐘，稍後排程再啟動
