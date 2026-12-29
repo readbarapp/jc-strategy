@@ -1,9 +1,4 @@
 [log truncated]
-2026-12-09 22:12:06 HKT [INFO] Pushed data commit to main
-2026-12-09 22:14:08 HKT [INFO] Pushed data commit to main
-2026-12-09 22:17:01 HKT [INFO] Pushed data commit to main
-2026-12-09 22:19:03 HKT [INFO] Pushed data commit to main
-2026-12-09 22:21:06 HKT [INFO] Pushed data commit to main
 2026-12-09 22:23:08 HKT [INFO] Pushed data commit to main
 2026-12-09 22:25:10 HKT [INFO] Pushed data commit to main
 2026-12-09 22:27:12 HKT [INFO] Pushed data commit to main
@@ -3580,3 +3575,6 @@
 2026-12-29 08:38:44 HKT [INFO] scraper_runner command=auto date=2026-12-29 tz=Asia/Hong_Kong
 2026-12-29 08:38:45 HKT [INFO] Detected HK race day 2026-12-29 ST (9 races)
 2026-12-29 08:38:45 HKT [INFO] 偵測到 HV 賽馬日，第一場 2026-12-29 18:40，監控窗 2026-12-29 18:20 開始；距離仍有 581 分鐘，稍後排程再啟動
+2026-12-29 15:49:48 HKT [INFO] scraper_runner command=auto date=2026-12-29 tz=Asia/Hong_Kong
+2026-12-29 15:49:48 HKT [INFO] Detected HK race day 2026-12-29 ST (9 races)
+2026-12-29 15:49:48 HKT [INFO] 偵測到 HV 賽馬日，第一場 2026-12-29 18:40，監控窗 2026-12-29 18:20 開始；距離仍有 150 分鐘，稍後排程再啟動
