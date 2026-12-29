@@ -1,6 +1,6 @@
 {
   "state": "idle",
-  "hk_time": "2026-12-30 06:15:21",
+  "hk_time": "2026-12-30 06:17:20",
   "is_race_day": false,
   "venue": "",
   "race_date": "2026-12-30",
@@ -12,9 +12,9 @@
     10,
     11
   ],
-  "last_sync": "2026-12-30 06:15:21",
+  "last_sync": "2026-12-30 06:17:20",
   "last_message": "今日香港無賽馬日",
   "workflow": "hkjc_monitor",
   "error": "",
-  "updated_at": "2026-12-30T06:15:21+08:00"
+  "updated_at": "2026-12-30T06:17:20+08:00"
 }
