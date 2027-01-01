@@ -1,5 +1,4 @@
 [log truncated]
-2026-12-13 14:51:17 HKT [INFO] Wrote 9 checkpoint rows from 9 ticks (races=[5])
 2026-12-13 14:51:28 HKT [ERROR] getJSON winplaodds JSON decode failed: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 2026-12-13 14:51:28 HKT [INFO] Wrote 9 checkpoint rows from 9 ticks (races=[5])
 2026-12-13 14:52:00 HKT [INFO] Pushed data commit to main
@@ -3581,3 +3580,4 @@
 2027-01-01 16:41:26 HKT [INFO] Wrote 14 checkpoint rows from 14 ticks (races=[8, 9])
 2027-01-01 16:42:09 HKT [INFO] Pushed data commit to main
 2027-01-01 16:44:11 HKT [INFO] Pushed data commit to main
+2027-01-01 16:46:14 HKT [INFO] Pushed data commit to main
