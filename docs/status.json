@@ -1,18 +1,18 @@
 {
   "state": "idle",
-  "hk_time": "2027-01-02 00:14:36",
-  "is_race_day": true,
-  "venue": "ST",
-  "race_date": "2027-01-01",
+  "hk_time": "2027-01-02 06:19:03",
+  "is_race_day": false,
+  "venue": "",
+  "race_date": "2027-01-02",
   "races_monitored_today": [
     8,
     9,
     10,
     11
   ],
-  "last_sync": "2027-01-02 00:14:36",
-  "last_message": "賽果寫入 14 列",
+  "last_sync": "2027-01-02 06:19:03",
+  "last_message": "今日香港無賽馬日",
   "workflow": "hkjc_monitor",
   "error": "",
-  "updated_at": "2027-01-02T00:14:36+08:00"
+  "updated_at": "2027-01-02T06:19:03+08:00"
 }
