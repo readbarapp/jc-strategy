@@ -1,13 +1,13 @@
 {
   "state": "running",
-  "hk_time": "2027-01-01 15:49:15",
+  "hk_time": "2027-01-01 15:51:18",
   "is_race_day": true,
   "venue": "ST",
   "race_date": "2027-01-01",
   "races_monitored_today": [],
-  "last_sync": "2027-01-01 15:49:15",
+  "last_sync": "2027-01-01 15:51:18",
   "last_message": "已監控場次 —",
   "workflow": "hkjc_monitor",
   "error": "",
-  "updated_at": "2027-01-01T15:49:15+08:00"
+  "updated_at": "2027-01-01T15:51:18+08:00"
 }
